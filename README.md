@@ -26,11 +26,11 @@ Total: **13,294** lines of code across **112** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.6 / 10**
+Overall score: **5.7 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/7 approved changesets -- score normalized to 0
+- **Code-Review** (1/10) — Found 1/6 approved changesets -- score normalized to 1
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 24 | 2 | 0 | 0 | 27 |
-| last60d | 2026-10-01 | 5 | 42 | 2 | 0 | 0 | 56 |
-| 90d | 2026-09-01 | 13 | 51 | 2 | 3 | 0 | 73 |
-| last180d | 2026-06-03 | 14 | 113 | 3 | 5 | 1 | 129 |
-| 360d | 2025-12-05 | 20 | 135 | 4 | 9 | 2 | 170 |
-| last720d | 2024-12-10 | 20 | 140 | 4 | 13 | 4 | 175 |
+| 30d | 2026-11-01 | 0 | 24 | 2 | 0 | 0 | 27 |
+| last60d | 2026-10-02 | 5 | 41 | 2 | 0 | 0 | 56 |
+| 90d | 2026-09-02 | 13 | 51 | 2 | 3 | 0 | 73 |
+| last180d | 2026-06-04 | 14 | 113 | 3 | 5 | 1 | 129 |
+| 360d | 2025-12-06 | 20 | 135 | 4 | 9 | 2 | 170 |
+| last720d | 2024-12-11 | 20 | 140 | 4 | 13 | 4 | 175 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for wetty lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:24:47Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:37:08Z._
