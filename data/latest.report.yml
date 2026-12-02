@@ -7,7 +7,7 @@ about:
   latestVersion: "v4.2.1"
   latestRelease: "v4.2.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T16:36:46Z
+  collectedAt: 2026-12-02T22:15:16Z
 timeline:
   created: 2014-03-29
   lastCommit: 2026-11-27
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2026-10-25
   lastPrerelease: 
 popularity:
-  star: 5490
+  star: 5492
   watcher: 95
-  fork: 770
+  fork: 772
   release: 43
   contributor: 75
   pullRequest: 410
@@ -32,7 +32,7 @@ language:
 totalBytes: 301202
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
     mergedPR: 24
     openPR: 2
@@ -40,7 +40,7 @@ recent:
     openIssue: 0
     commit: 27
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 5
     mergedPR: 41
     openPR: 2
@@ -48,23 +48,23 @@ recent:
     openIssue: 0
     commit: 56
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 13
-    mergedPR: 51
+    mergedPR: 49
     openPR: 2
     closedIssue: 3
     openIssue: 0
     commit: 73
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 14
-    mergedPR: 113
+    mergedPR: 107
     openPR: 3
     closedIssue: 5
     openIssue: 1
     commit: 129
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 20
     mergedPR: 135
     openPR: 4
@@ -72,7 +72,7 @@ recent:
     openIssue: 2
     commit: 170
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 20
     mergedPR: 140
     openPR: 4
@@ -88,7 +88,7 @@ total:
   commit: 692
 ---
 path: /home/runner/.x-repo/github.com/butlerx/wetty
-collectedAt: 2026-12-01T16:36:47Z
+collectedAt: 2026-12-02T22:15:18Z
 loc:
   TypeScript:
     code: 7048
