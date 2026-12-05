@@ -14,12 +14,12 @@ x install wetty
 
 ## Code insight
 
-Total: **13,294** lines of code across **112** files in the top 5 languages.
+Total: **13,305** lines of code across **112** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | TypeScript | 7,048 | 293 | 870 | 94 |
-| Yaml | 4,597 | 13 | 1,325 | 3 |
+| Yaml | 4,608 | 13 | 1,329 | 3 |
 | JavaScript | 696 | 27 | 24 | 4 |
 | Json | 279 | 0 | 0 | 6 |
 | Sass | 263 | 3 | 28 | 5 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.2.1` (2026-10-25)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 43 · **Merged PRs**: 302 · **Open PRs**: 8 · **Closed issues**: 329 · **Open issues**: 6 · **Commits**: 692
+- **Releases**: 43 · **Merged PRs**: 305 · **Open PRs**: 5 · **Closed issues**: 329 · **Open issues**: 6 · **Commits**: 695
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 24 | 6 | 0 | 0 | 27 |
-| last60d | 2026-10-05 | 5 | 40 | 6 | 0 | 0 | 56 |
-| 90d | 2026-09-05 | 13 | 48 | 6 | 3 | 0 | 73 |
-| last180d | 2026-06-07 | 14 | 107 | 7 | 5 | 1 | 129 |
-| 360d | 2025-12-09 | 20 | 135 | 8 | 9 | 2 | 170 |
-| last720d | 2024-12-14 | 20 | 140 | 8 | 13 | 4 | 175 |
+| 30d | 2026-11-05 | 0 | 27 | 3 | 0 | 0 | 30 |
+| last60d | 2026-10-06 | 4 | 43 | 3 | 0 | 0 | 59 |
+| 90d | 2026-09-06 | 13 | 51 | 3 | 3 | 0 | 76 |
+| last180d | 2026-06-08 | 14 | 109 | 4 | 5 | 1 | 132 |
+| 360d | 2025-12-10 | 20 | 138 | 5 | 8 | 2 | 173 |
+| last720d | 2024-12-15 | 20 | 143 | 5 | 13 | 4 | 178 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for wetty lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:18:42Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:57:12Z._
