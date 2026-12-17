@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,500 · **Forks**: 772 · **Open issues**: 335 · **Contributors**: 75
+- **Stars**: 5,499 · **Forks**: 772 · **Open issues**: 335 · **Contributors**: 75
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 3 | 28 | 0 | 0 | 0 | 46 |
-| last60d | 2026-10-17 | 6 | 55 | 1 | 0 | 0 | 88 |
-| 90d | 2026-09-17 | 15 | 67 | 1 | 2 | 0 | 108 |
-| last180d | 2026-06-19 | 17 | 117 | 1 | 5 | 1 | 158 |
-| 360d | 2025-12-21 | 23 | 155 | 2 | 8 | 2 | 208 |
-| last720d | 2024-12-26 | 23 | 160 | 2 | 12 | 4 | 213 |
+| 30d | 2026-11-17 | 3 | 28 | 0 | 0 | 0 | 46 |
+| last60d | 2026-10-18 | 6 | 55 | 1 | 0 | 0 | 88 |
+| 90d | 2026-09-18 | 15 | 65 | 1 | 1 | 0 | 108 |
+| last180d | 2026-06-20 | 17 | 117 | 1 | 5 | 1 | 158 |
+| 360d | 2025-12-22 | 23 | 155 | 2 | 8 | 2 | 208 |
+| last720d | 2024-12-27 | 23 | 160 | 2 | 12 | 4 | 213 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for wetty lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:58:55Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:54:10Z._
