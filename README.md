@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,499 · **Forks**: 772 · **Open issues**: 335 · **Contributors**: 75
+- **Stars**: 5,499 · **Forks**: 773 · **Open issues**: 335 · **Contributors**: 75
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 331 · **Open PRs**: 3 · **Closed issues**: 329 · **Open issues**: 6 · **Commits**: 739
+- **Releases**: 46 · **Merged PRs**: 332 · **Open PRs**: 2 · **Closed issues**: 329 · **Open issues**: 6 · **Commits**: 740
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 3 | 37 | 1 | 0 | 0 | 55 |
-| last60d | 2026-10-19 | 6 | 64 | 2 | 0 | 0 | 97 |
-| 90d | 2026-09-19 | 15 | 74 | 2 | 1 | 0 | 117 |
-| last180d | 2026-06-21 | 17 | 126 | 2 | 5 | 1 | 167 |
-| 360d | 2025-12-23 | 23 | 164 | 3 | 8 | 2 | 217 |
-| last720d | 2024-12-28 | 23 | 169 | 3 | 12 | 4 | 222 |
+| 30d | 2026-11-19 | 3 | 38 | 0 | 0 | 0 | 56 |
+| last60d | 2026-10-20 | 6 | 65 | 1 | 0 | 0 | 98 |
+| 90d | 2026-09-20 | 15 | 75 | 1 | 1 | 0 | 118 |
+| last180d | 2026-06-22 | 17 | 127 | 1 | 5 | 1 | 168 |
+| 360d | 2025-12-24 | 23 | 165 | 2 | 8 | 2 | 218 |
+| last720d | 2024-12-29 | 23 | 170 | 2 | 12 | 4 | 223 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for wetty lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:53:36Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:45:18Z._
