@@ -14,15 +14,15 @@ x install wetty
 
 ## Code insight
 
-Total: **15,129** lines of code across **113** files in the top 5 languages.
+Total: **15,490** lines of code across **114** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 4,792 | 222 | 584 | 55 |
-| Rust | 4,752 | 37 | 559 | 44 |
-| Yaml | 3,764 | 15 | 1,082 | 3 |
+| TypeScript | 5,017 | 223 | 608 | 56 |
+| Rust | 4,861 | 43 | 564 | 44 |
+| Yaml | 3,780 | 15 | 1,084 | 3 |
 | JavaScript | 703 | 29 | 26 | 4 |
-| Json | 265 | 0 | 0 | 7 |
+| Json | 266 | 0 | 0 | 7 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v5.1.0` (2026-12-14)
-- **Last commit**: 2026-12-18
+- **Latest**: `v5.1.1` (2026-12-25)
+- **Last commit**: 2026-12-26
 
 ## Popularity
 
-- **Stars**: 5,502 · **Forks**: 772 · **Open issues**: 335 · **Contributors**: 75
+- **Stars**: 5,503 · **Forks**: 772 · **Open issues**: 336 · **Contributors**: 75
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 332 · **Open PRs**: 2 · **Closed issues**: 329 · **Open issues**: 6 · **Commits**: 740
+- **Releases**: 47 · **Merged PRs**: 345 · **Open PRs**: 3 · **Closed issues**: 329 · **Open issues**: 7 · **Commits**: 757
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 3 | 32 | 0 | 0 | 0 | 50 |
-| last60d | 2026-10-25 | 5 | 57 | 1 | 0 | 0 | 75 |
-| 90d | 2026-09-25 | 14 | 73 | 1 | 1 | 0 | 108 |
-| last180d | 2026-06-27 | 17 | 125 | 1 | 4 | 1 | 166 |
-| 360d | 2025-12-29 | 23 | 165 | 2 | 7 | 2 | 218 |
-| last720d | 2025-01-03 | 23 | 170 | 2 | 12 | 4 | 223 |
+| 30d | 2026-11-27 | 4 | 42 | 1 | 0 | 1 | 67 |
+| last60d | 2026-10-28 | 4 | 70 | 2 | 0 | 1 | 92 |
+| 90d | 2026-09-28 | 11 | 86 | 2 | 1 | 1 | 125 |
+| last180d | 2026-06-30 | 18 | 138 | 2 | 4 | 2 | 183 |
+| 360d | 2026-01-01 | 24 | 178 | 3 | 7 | 3 | 235 |
+| last720d | 2025-01-06 | 24 | 183 | 3 | 12 | 5 | 240 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for wetty lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:46:18Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:22:48Z._
