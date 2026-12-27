@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/butlerx/wetty/releases/481363215",
-  "assets_url": "https://api.github.com/repos/butlerx/wetty/releases/481363215/assets",
-  "upload_url": "https://uploads.github.com/repos/butlerx/wetty/releases/481363215/assets{?name,label}",
-  "html_url": "https://github.com/butlerx/wetty/releases/tag/v5.1.0",
-  "id": 481363215,
+  "url": "https://api.github.com/repos/butlerx/wetty/releases/496958761",
+  "assets_url": "https://api.github.com/repos/butlerx/wetty/releases/496958761/assets",
+  "upload_url": "https://uploads.github.com/repos/butlerx/wetty/releases/496958761/assets{?name,label}",
+  "html_url": "https://github.com/butlerx/wetty/releases/tag/v5.1.1",
+  "id": 496958761,
   "author": {
     "login": "butlerx",
     "id": 867930,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOARZHEs4csQUP",
-  "tag_name": "v5.1.0",
-  "target_commitish": "756030970250cead0bf00fdc2444a23b4de01300",
-  "name": "v5.1.0",
+  "node_id": "RE_kwDOARZHEs4dnv0p",
+  "tag_name": "v5.1.1",
+  "target_commitish": "7ea3380055237c74163ee45c30631a422a8f45ef",
+  "name": "v5.1.1",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-14T09:18:40Z",
-  "updated_at": "2026-12-14T09:20:15Z",
-  "published_at": "2026-12-14T09:20:15Z",
+  "created_at": "2026-12-25T05:11:03Z",
+  "updated_at": "2026-12-25T05:11:22Z",
+  "published_at": "2026-12-25T05:11:22Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/butlerx/wetty/tarball/v5.1.0",
-  "zipball_url": "https://api.github.com/repos/butlerx/wetty/zipball/v5.1.0",
-  "body": "## [5.1.0](https://github.com/butlerx/wetty/compare/v5.0.0...v5.1.0) (2026-12-14)\n\n\n### Features\n\n* ship prebuilt servers for FreeBSD and NetBSD x64 ([c9ef284](https://github.com/butlerx/wetty/commit/c9ef284e752f2dce58682723a0a75fd9dc1a2e8c))"
+  "tarball_url": "https://api.github.com/repos/butlerx/wetty/tarball/v5.1.1",
+  "zipball_url": "https://api.github.com/repos/butlerx/wetty/zipball/v5.1.1",
+  "body": "## [5.1.1](https://github.com/butlerx/wetty/compare/v5.1.0...v5.1.1) (2026-12-25)\n\n\n### Bug Fixes\n\n* **server:** accept same-origin requests with explicit default ports ([826d4c4](https://github.com/butlerx/wetty/commit/826d4c408bdd13b19034f3f90ead9fdf49e71ca7)), refs [#782](https://github.com/butlerx/wetty/issues/782)"
 }
