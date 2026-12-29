@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 4 | 42 | 1 | 1 | 0 | 65 |
-| last60d | 2026-10-29 | 4 | 70 | 2 | 1 | 0 | 92 |
-| 90d | 2026-09-29 | 11 | 85 | 2 | 1 | 0 | 123 |
-| last180d | 2026-07-01 | 18 | 138 | 2 | 5 | 1 | 181 |
-| 360d | 2026-01-02 | 24 | 178 | 3 | 8 | 2 | 235 |
-| last720d | 2025-01-07 | 24 | 183 | 3 | 13 | 4 | 240 |
+| 30d | 2026-11-29 | 4 | 42 | 1 | 1 | 0 | 65 |
+| last60d | 2026-10-30 | 4 | 67 | 2 | 1 | 0 | 92 |
+| 90d | 2026-09-30 | 9 | 85 | 2 | 1 | 0 | 123 |
+| last180d | 2026-07-02 | 18 | 138 | 2 | 4 | 1 | 181 |
+| 360d | 2026-01-03 | 24 | 178 | 3 | 8 | 2 | 235 |
+| last720d | 2025-01-08 | 24 | 183 | 3 | 13 | 4 | 240 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for wetty lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:16:57Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:39:50Z._
