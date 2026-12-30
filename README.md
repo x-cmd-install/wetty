@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 345 · **Open PRs**: 3 · **Closed issues**: 330 · **Open issues**: 6 · **Commits**: 757
+- **Releases**: 47 · **Merged PRs**: 345 · **Open PRs**: 4 · **Closed issues**: 330 · **Open issues**: 6 · **Commits**: 757
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 4 | 42 | 1 | 1 | 0 | 65 |
-| last60d | 2026-10-30 | 4 | 67 | 2 | 1 | 0 | 92 |
-| 90d | 2026-09-30 | 9 | 85 | 2 | 1 | 0 | 123 |
-| last180d | 2026-07-02 | 18 | 138 | 2 | 4 | 1 | 181 |
-| 360d | 2026-01-03 | 24 | 178 | 3 | 8 | 2 | 235 |
-| last720d | 2025-01-08 | 24 | 183 | 3 | 13 | 4 | 240 |
+| 30d | 2026-11-30 | 4 | 42 | 2 | 1 | 0 | 65 |
+| last60d | 2026-10-31 | 4 | 67 | 3 | 1 | 0 | 92 |
+| 90d | 2026-10-01 | 9 | 85 | 3 | 1 | 0 | 123 |
+| last180d | 2026-07-03 | 18 | 137 | 3 | 4 | 1 | 181 |
+| 360d | 2026-01-04 | 24 | 178 | 4 | 8 | 2 | 235 |
+| last720d | 2025-01-09 | 24 | 183 | 4 | 13 | 4 | 240 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for wetty lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:39:50Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:09:09Z._
