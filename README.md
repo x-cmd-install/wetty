@@ -14,15 +14,15 @@ x install wetty
 
 ## Code insight
 
-Total: **15,490** lines of code across **114** files in the top 5 languages.
+Total: **34,088** lines of code across **224** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 5,017 | 223 | 608 | 56 |
-| Rust | 4,861 | 43 | 564 | 44 |
-| Yaml | 3,780 | 15 | 1,084 | 3 |
-| JavaScript | 703 | 29 | 26 | 4 |
-| Json | 266 | 0 | 0 | 7 |
+| Rust | 18,379 | 213 | 1,570 | 111 |
+| TypeScript | 8,294 | 451 | 877 | 84 |
+| Yaml | 3,790 | 21 | 1,083 | 4 |
+| Tsx | 1,312 | 77 | 105 | 17 |
+| Sass | 854 | 22 | 139 | 8 |
 
 ## OpenSSF Scorecard
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.1.1` (2026-12-25)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2027-01-01
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 345 · **Open PRs**: 4 · **Closed issues**: 330 · **Open issues**: 6 · **Commits**: 757
+- **Releases**: 47 · **Merged PRs**: 361 · **Open PRs**: 5 · **Closed issues**: 330 · **Open issues**: 6 · **Commits**: 772
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 4 | 42 | 2 | 1 | 0 | 65 |
-| last60d | 2026-11-01 | 4 | 67 | 3 | 1 | 0 | 92 |
-| 90d | 2026-10-02 | 9 | 84 | 3 | 1 | 0 | 123 |
-| last180d | 2026-07-04 | 18 | 136 | 3 | 4 | 1 | 181 |
-| 360d | 2026-01-05 | 24 | 178 | 4 | 8 | 2 | 235 |
-| last720d | 2025-01-10 | 24 | 183 | 4 | 13 | 4 | 240 |
+| 30d | 2026-12-02 | 4 | 58 | 3 | 1 | 0 | 80 |
+| last60d | 2026-11-02 | 4 | 83 | 4 | 1 | 0 | 107 |
+| 90d | 2026-10-03 | 9 | 100 | 4 | 1 | 0 | 138 |
+| last180d | 2026-07-05 | 18 | 152 | 4 | 4 | 1 | 196 |
+| 360d | 2026-01-06 | 24 | 194 | 5 | 8 | 2 | 250 |
+| last720d | 2025-01-11 | 24 | 199 | 5 | 13 | 4 | 255 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for wetty lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:09:04Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:32:56Z._
