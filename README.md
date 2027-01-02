@@ -14,13 +14,13 @@ x install wetty
 
 ## Code insight
 
-Total: **34,088** lines of code across **224** files in the top 5 languages.
+Total: **35,170** lines of code across **227** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 18,379 | 213 | 1,570 | 111 |
-| TypeScript | 8,294 | 451 | 877 | 84 |
-| Yaml | 3,790 | 21 | 1,083 | 4 |
+| Rust | 19,872 | 233 | 1,696 | 119 |
+| TypeScript | 7,833 | 406 | 834 | 79 |
+| Yaml | 3,767 | 21 | 1,077 | 4 |
 | Tsx | 1,312 | 77 | 105 | 17 |
 | Sass | 854 | 22 | 139 | 8 |
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,504 · **Forks**: 772 · **Open issues**: 336 · **Contributors**: 75
+- **Stars**: 5,505 · **Forks**: 772 · **Open issues**: 337 · **Contributors**: 75
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 361 · **Open PRs**: 5 · **Closed issues**: 330 · **Open issues**: 6 · **Commits**: 772
+- **Releases**: 47 · **Merged PRs**: 364 · **Open PRs**: 4 · **Closed issues**: 330 · **Open issues**: 7 · **Commits**: 775
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 4 | 58 | 3 | 1 | 0 | 80 |
-| last60d | 2026-11-02 | 4 | 83 | 4 | 1 | 0 | 107 |
-| 90d | 2026-10-03 | 9 | 100 | 4 | 1 | 0 | 138 |
-| last180d | 2026-07-05 | 18 | 152 | 4 | 4 | 1 | 196 |
-| 360d | 2026-01-06 | 24 | 194 | 5 | 8 | 2 | 250 |
-| last720d | 2025-01-11 | 24 | 199 | 5 | 13 | 4 | 255 |
+| 30d | 2026-12-03 | 4 | 61 | 2 | 1 | 1 | 83 |
+| last60d | 2026-11-03 | 4 | 86 | 3 | 1 | 1 | 110 |
+| 90d | 2026-10-04 | 9 | 103 | 3 | 1 | 1 | 141 |
+| last180d | 2026-07-06 | 18 | 155 | 3 | 4 | 2 | 199 |
+| 360d | 2026-01-07 | 24 | 197 | 4 | 8 | 3 | 253 |
+| last720d | 2025-01-12 | 24 | 202 | 4 | 13 | 5 | 258 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for wetty lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:32:56Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:14:04Z._
