@@ -2,12 +2,12 @@ about:
   description: "Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much better)"
   license: MIT
   homepage: https://butlerx.github.io/wetty
-  head: 9d652e4
+  head: 0c3301f
   archived: false
   latestVersion: "v5.1.1"
   latestRelease: "v5.1.1"
   latestPrerelease: "v5.0.0-rc.1"
-  collectedAt: 2027-01-01T07:32:33Z
+  collectedAt: 2027-01-02T07:13:55Z
 timeline:
   created: 2014-03-29
   lastCommit: 2027-01-01
@@ -15,96 +15,96 @@ timeline:
   lastRelease: 2026-12-25
   lastPrerelease: 2026-12-13
 popularity:
-  star: 5504
+  star: 5505
   watcher: 93
   fork: 772
   release: 47
   contributor: 75
-  pullRequest: 475
-  issue: 336
+  pullRequest: 477
+  issue: 337
 language:
-  Rust: 737271
-  TypeScript: 399747
+  Rust: 805254
+  TypeScript: 381830
   JavaScript: 24560
   SCSS: 17320
-  Shell: 6273
-  Dockerfile: 3200
+  Shell: 8270
+  Dockerfile: 4346
   HTML: 1014
-totalBytes: 1189385
+totalBytes: 1242594
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 4
-    mergedPR: 58
+    mergedPR: 61
+    openPR: 2
+    closedIssue: 1
+    openIssue: 1
+    commit: 83
+  last60d:
+    since: 2026-11-03
+    release: 4
+    mergedPR: 86
     openPR: 3
     closedIssue: 1
-    openIssue: 0
-    commit: 80
-  last60d:
-    since: 2026-11-02
-    release: 4
-    mergedPR: 83
-    openPR: 4
-    closedIssue: 1
-    openIssue: 0
-    commit: 107
-  last90d:
-    since: 2026-10-03
-    release: 9
-    mergedPR: 100
-    openPR: 4
-    closedIssue: 1
-    openIssue: 0
-    commit: 138
-  last180d:
-    since: 2026-07-05
-    release: 18
-    mergedPR: 152
-    openPR: 4
-    closedIssue: 4
     openIssue: 1
-    commit: 196
-  last360d:
-    since: 2026-01-06
-    release: 24
-    mergedPR: 194
-    openPR: 5
-    closedIssue: 8
+    commit: 110
+  last90d:
+    since: 2026-10-04
+    release: 9
+    mergedPR: 103
+    openPR: 3
+    closedIssue: 1
+    openIssue: 1
+    commit: 141
+  last180d:
+    since: 2026-07-06
+    release: 18
+    mergedPR: 155
+    openPR: 3
+    closedIssue: 4
     openIssue: 2
-    commit: 250
-  last720d:
-    since: 2025-01-11
+    commit: 199
+  last360d:
+    since: 2026-01-07
     release: 24
-    mergedPR: 199
-    openPR: 5
+    mergedPR: 197
+    openPR: 4
+    closedIssue: 8
+    openIssue: 3
+    commit: 253
+  last720d:
+    since: 2025-01-12
+    release: 24
+    mergedPR: 202
+    openPR: 4
     closedIssue: 13
-    openIssue: 4
-    commit: 255
+    openIssue: 5
+    commit: 258
 total:
   release: 47
-  mergedPR: 361
-  openPR: 5
+  mergedPR: 364
+  openPR: 4
   closedIssue: 330
-  openIssue: 6
-  commit: 772
+  openIssue: 7
+  commit: 775
 ---
 path: /home/runner/.x-repo/github.com/butlerx/wetty
-collectedAt: 2027-01-01T07:32:35Z
+collectedAt: 2027-01-02T07:13:57Z
 loc:
   Rust:
-    code: 18379
-    comments: 213
-    blanks: 1570
-    files: 111
+    code: 19872
+    comments: 233
+    blanks: 1696
+    files: 119
   TypeScript:
-    code: 8294
-    comments: 451
-    blanks: 877
-    files: 84
+    code: 7833
+    comments: 406
+    blanks: 834
+    files: 79
   Yaml:
-    code: 3790
+    code: 3767
     comments: 21
-    blanks: 1083
+    blanks: 1077
     files: 4
   Tsx:
     code: 1312
@@ -122,25 +122,25 @@ loc:
     blanks: 28
     files: 4
   Json:
-    code: 286
+    code: 283
     comments: 0
     blanks: 0
     files: 8
   Toml:
-    code: 174
-    comments: 16
-    blanks: 34
-    files: 6
+    code: 235
+    comments: 24
+    blanks: 44
+    files: 12
+  Dockerfile:
+    code: 70
+    comments: 19
+    blanks: 9
+    files: 3
   Html:
     code: 68
     comments: 1
     blanks: 4
     files: 2
-  Dockerfile:
-    code: 55
-    comments: 10
-    blanks: 8
-    files: 3
   Css:
     code: 44
     comments: 0
@@ -163,14 +163,14 @@ loc:
     files: 3
   Markdown:
     code: 0
-    comments: 1633
-    blanks: 641
+    comments: 1655
+    blanks: 637
     files: 18
 total:
-  code: 34504
-  comments: 3534
-  blanks: 4598
-  files: 273
+  code: 35538
+  comments: 3707
+  blanks: 4687
+  files: 282
 ---
 date: "2026-11-30"
 repo:
